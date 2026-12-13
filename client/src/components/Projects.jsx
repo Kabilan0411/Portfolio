@@ -29,7 +29,7 @@ const projects = [
     tech: ['Python', 'XGBoost', 'LightGBM', 'Random Forest', 'SHAP', 'Streamlit', 'FastAPI', 'SQL', 'Power BI'],
     gradient: 'from-indigo-500/20 to-cyan-500/20',
     accent: '#6366f1',
-    github: 'https://github.com/Kabilan0411',
+    github: 'https://github.com/Kabilan0411/EV-vehicel-Analys',
     live: 'https://ev-vehicel-analys-euamu5mtg8ujzsjrr2kfe4.streamlit.app/',
     features: [
       '6-Model Leakage-Safe Pipeline',
@@ -49,7 +49,7 @@ const projects = [
     tech: ['Python', 'Scikit-learn', 'Random Forest', 'Pandas', 'NumPy', 'Streamlit', 'Plotly'],
     gradient: 'from-purple-500/20 to-pink-500/20',
     accent: '#a855f7',
-    github: 'https://github.com/Kabilan0411',
+    github: 'https://github.com/Kabilan0411/Food-Delivery-Analytics',
     live: 'https://food-delivery-analytics-ph4kxhdrz8gnxsltggtewd.streamlit.app/',
     features: [
       '45,593 Training Records',
@@ -69,7 +69,7 @@ const projects = [
     tech: ['Python', 'Statsmodels', 'SARIMA', 'Holt-Winters', 'Pandas', 'Streamlit', 'Power BI', 'Excel'],
     gradient: 'from-emerald-500/20 to-teal-500/20',
     accent: '#10b981',
-    github: 'https://github.com/Kabilan0411',
+    github: 'https://github.com/Kabilan0411/Amazan-Indian-Retail-Intelligence',
     live: 'https://amazan-indian-retail-intelligence-nz33sk8neyuywoz6cktfde.streamlit.app/',
     features: [
       '9,000 Orders · 10 States',
